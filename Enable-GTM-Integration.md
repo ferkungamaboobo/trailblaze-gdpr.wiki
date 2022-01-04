@@ -1,10 +1,11 @@
 ## Implementation
 1. Navigate to "Google Tag Manager Settings" under the "GDPR Settings" settings page.
 1. Check the box that says **Enable GTM Integration**
-1. Enter the code after the "GTM" from the GTM container ID.
+1. Enter the code after the "GTM" from the GTM container ID in the "GTM Container ID" field.
 
 ## Caveats
 * This will not validate the Container ID.
+* Do not include the "GTM" in the "GTM Container ID" field.
 * This revokes consent by default in the HTML of the page. The consent is only granted via JavaScript functions later.
 * There are additional actions to take to have GTM work correctly. Please see
 
