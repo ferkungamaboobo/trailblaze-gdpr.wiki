@@ -4,6 +4,7 @@
 
 ## Caveats
 * This creates elements on every page
+* If using Elementor, the styling uses `var(--e-global-color-primary)` and `var(--e-global-color-accent`) as the first option in the color stack.
 
 
 ***
