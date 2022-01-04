@@ -7,7 +7,7 @@
 * This will not validate the Container ID.
 * Do not include the "GTM" in the "GTM Container ID" field.
 * This revokes consent by default in the HTML of the page. The consent is only granted via JavaScript functions later.
-* There are additional actions to take to have GTM work correctly. Please see
+* There are additional actions to take to have GTM work correctly. Please see the Configuring Tag Manager [wiki page](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Configuring-Tag-Manager).
 
 
 ***
