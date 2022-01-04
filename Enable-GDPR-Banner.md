@@ -31,9 +31,9 @@ This file can be viewed at (https://github.com/ferkungamaboobo/trailblaze-gdpr/b
 
 	<script type='text/javascript' src='https://domain.com/wp-content/plugins/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js' id='trailblaze_gdpr_banner_script-js'></script>
 
-This file can be viewed at (https://github.com/ferkungamaboobo/trailblaze-gdpr/blob/main/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js).
+This file can be viewed at https://github.com/ferkungamaboobo/trailblaze-gdpr/blob/main/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js.
 
-The scripts are explained at https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/trailblaze-gdpr-banner-script.js
+The scripts are explained at the script's [Wiki page](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/trailblaze-gdpr-banner-script.js)
 
 ***
 
