@@ -1,6 +1,6 @@
 To enable all the features of the plugin a number of updates are needed for Google Tag Manager.
 
-There is one further edit to Google Analytics required to enable all the features of the plugin. See the Configuring Google Analytics [wiki page](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Configuring-Google-Analytics/).
+There is one further edit to Google Analytics required to enable all the features of the plugin. See the Configuring Google Analytics [wiki page](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Configuring-Google-Analytics).
 
 ## Admin
 The admin settings enable the consent settings in GTM.
