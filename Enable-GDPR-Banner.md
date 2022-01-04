@@ -23,13 +23,13 @@ The code connects with `wp_footer`, `wp_enqueue_scripts` in the header, and `wp_
 
 #### CSS Stylesheet to `wp_enqueue_scripts` in the header
 
-	<link rel='stylesheet' id='trailblaze-gdpr-banner-css'  href='https://trailblazing.agency/wp-content/plugins/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-styles.css?ver=5.8.2' type='text/css' media='all' />
+	<link rel='stylesheet' id='trailblaze-gdpr-banner-css'  href='https://domain.com/wp-content/plugins/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-styles.css?ver=5.8.2' type='text/css' media='all' />
 
 This file can be viewed at (https://github.com/ferkungamaboobo/trailblaze-gdpr/blob/main/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-styles.css).
 
 #### Javascript File to `wp_enqueue_scripts` in the footer
 
-	<script type='text/javascript' src='https://trailblazing.agency/wp-content/plugins/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js' id='trailblaze_gdpr_banner_script-js'></script>
+	<script type='text/javascript' src='https://domain.com/wp-content/plugins/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js' id='trailblaze_gdpr_banner_script-js'></script>
 
 This file can be viewed at (https://github.com/ferkungamaboobo/trailblaze-gdpr/blob/main/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js).
 
