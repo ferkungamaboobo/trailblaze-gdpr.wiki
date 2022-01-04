@@ -6,4 +6,4 @@ Welcome to the trailblaze-gdpr wiki!
 * [Enable Gravity Forms Database Deletion](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Enable-Gravity-Forms-Database-Deletion)
 
 ## Configuring Tag Manager
-* 2
+* [Configuring Tag Manager](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Configuring-Tag-Manager)
