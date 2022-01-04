@@ -6,6 +6,7 @@
 ## Caveats
 * This will not validate the Container ID.
 * This revokes consent by default in the HTML of the page. The consent is only granted via JavaScript functions later.
+* There are additional actions to take to have GTM work correctly. Please see
 
 
 ***
