@@ -4,8 +4,8 @@
 1. Enter the code after the "GTM" from the GTM container ID.
 
 ## Caveats
-* This creates elements on every page
-* If using Elementor, the styling uses `var(--e-global-color-primary)` and `var(--e-global-color-accent`) as the first option in the color stack.
+* This will not validate the Container ID.
+* This revokes consent by default in the HTML of the page. The consent is only granted via JavaScript functions later.
 
 
 ***
