@@ -8,3 +8,6 @@ Welcome to the trailblaze-gdpr wiki!
 ## Configurations
 * [Configuring Tag Manager](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Configuring-Tag-Manager)
 * [Configuring Google Analytics](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Configuring-Google-Analytics)
+
+## Cookie Declaration
+* [Cookie Declaration](https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/Cookie-Declaration)
