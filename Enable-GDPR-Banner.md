@@ -33,7 +33,7 @@ This file can be viewed at (https://github.com/ferkungamaboobo/trailblaze-gdpr/b
 
 This file can be viewed at (https://github.com/ferkungamaboobo/trailblaze-gdpr/blob/main/trailblaze-gdpr/gdpr-banner/trailblaze-gdpr-banner-script.js).
 
-The scripts are explained at
+The scripts are explained at https://github.com/ferkungamaboobo/trailblaze-gdpr/wiki/trailblaze-gdpr-banner-script.js
 
 ***
 
