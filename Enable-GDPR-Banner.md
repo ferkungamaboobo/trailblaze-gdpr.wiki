@@ -1,5 +1,5 @@
 ## Implementation
-1. Navigate to "GDPR Banner Settings" under the "Firmidable" settings page.
+1. Navigate to "GDPR Banner Settings" under the "GDPR Settings" settings page.
 1. Check the box that says **Enable GDPR Banner**
 
 ## Caveats
