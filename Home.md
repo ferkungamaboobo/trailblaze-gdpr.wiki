@@ -1,7 +1,9 @@
 Welcome to the trailblaze-gdpr wiki!
 
 ## List of features
-* 1
+* Enable GDPR Banner
+* Enable GTM Integration
+* Enable Gravity Forms Database Deletion
 
 ## Configuring Tag Manager
 * 2
